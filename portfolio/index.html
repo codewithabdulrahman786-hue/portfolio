@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdul Rahman | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Abdul Rahman, a full-stack developer working with Python and React, based in Madurai, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">AR<span>.</span></a>
+    <!--- Navbar-->
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme">◐</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow mono">Hi, my name is</p>
+        <h1>Abdul Rahman.</h1>
+        <h2 class="typed-line">I build <span id="typed" class="accent"></span><span class="caret">|</span></h2>
+        <p class="lead">
+          Full-stack developer working with Python and React. I came into software from
+          mechanical engineering, so I like systems that are well-structured, tested and built to last.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <p class="location mono">📍 Madurai, Tamil Nadu, India</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section reveal" id="about">
+      <h3 class="section-title"><span class="mono">01.</span> About me</h3>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I started with a Diploma in Mechanical Engineering, where I learned to break big problems
+            into parts, respect constraints and measure twice. Then I found programming and never looked back.
+          </p>
+          <p>
+            I taught myself Python and full-stack web development by building things: APIs, dashboards
+            and interfaces. Today I'm focused on writing clean backends in Python and responsive,
+            accessible frontends in React.
+          </p>
+          <p>
+            I'm looking for a team where I can contribute, learn from experienced engineers and grow into a
+            well-rounded full-stack developer.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong data-count="10">0</strong><span>Projects built</span></li>
+          <li><strong data-count="2">0</strong><span>Core languages</span></li>
+          <li><strong data-count="365">0</strong><span>Days learning</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section reveal" id="skills">
+      <h3 class="section-title"><span class="mono">02.</span> Skills</h3>
+      <div class="skills-grid">
+        <div class="card">
+          <h4>Frontend</h4>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Responsive Design</span></div>
+        </div>
+        <div class="card">
+          <h4>Backend</h4>
+          <div class="chips"><span>Python</span><span>Flask / Django</span><span>REST APIs</span><span>Authentication</span></div>
+        </div>
+        <div class="card">
+          <h4>Data &amp; Tools</h4>
+          <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>Git &amp; GitHub</span><span>VS Code</span><span>Linux basics</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section reveal" id="projects">
+      <h3 class="section-title"><span class="mono">03.</span> Projects</h3>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="react">React</button>
+        <button class="filter" data-filter="python">Python</button>
+        <button class="filter" data-filter="fullstack">Full-stack</button>
+      </div>
+
+      <!-- Replace titles, descriptions and links with your real projects -->
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project" data-category="fullstack">
+          <div class="project-top"><span class="folder">▣</span>
+            <div class="links"><a href="#" aria-label="GitHub repository">GitHub</a><a href="#" aria-label="Live demo">Live</a></div>
+          </div>
+          <h4>Task Manager App</h4>
+          <p>Full-stack task tracker with user accounts, drag-and-drop boards and a REST API.</p>
+          <ul class="tech mono"><li>React</li><li>Flask</li><li>PostgreSQL</li></ul>
+        </article>
+
+        <article class="project" data-category="python">
+          <div class="project-top"><span class="folder">▣</span>
+            <div class="links"><a href="#" aria-label="GitHub repository">GitHub</a></div>
+          </div>
+          <h4>Expense Analyzer</h4>
+          <p>Python tool that reads bank CSV exports, categorizes spending and generates monthly charts.</p>
+          <ul class="tech mono"><li>Python</li><li>Pandas</li><li>Matplotlib</li></ul>
+        </article>
+
+        <article class="project" data-category="react">
+          <div class="project-top"><span class="folder">▣</span>
+            <div class="links"><a href="#" aria-label="GitHub repository">GitHub</a><a href="#" aria-label="Live demo">Live</a></div>
+          </div>
+          <h4>Weather Dashboard</h4>
+          <p>Responsive weather dashboard with city search, 5-day forecast and saved locations.</p>
+          <ul class="tech mono"><li>React</li><li>REST API</li><li>CSS</li></ul>
+        </article>
+
+        <article class="project" data-category="fullstack">
+          <div class="project-top"><span class="folder">▣</span>
+            <div class="links"><a href="#" aria-label="GitHub repository">GitHub</a></div>
+          </div>
+          <h4>Blog Platform</h4>
+          <p>Markdown-based blog with authentication, comments and an admin dashboard.</p>
+          <ul class="tech mono"><li>React</li><li>Django</li><li>SQLite</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section reveal contact" id="contact">
+      <h3 class="section-title center"><span class="mono">04.</span> Let's talk</h3>
+      <p class="lead center-text">
+        I'm open to junior full-stack roles, internships and freelance work. Send me a message and I'll get back to you.
+      </p>
+      <form class="form" id="contactForm" novalidate>
+        <label>Name<input type="text" id="name" required placeholder="Your name" /></label>
+        <label>Email<input type="email" id="email" required placeholder="you@example.com" /></label>
+        <label>Message<textarea id="message" rows="5" required placeholder="How can I help?"></textarea></label>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:your.email@example.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono">Designed &amp; built by Abdul Rahman · <span id="year"></span></p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
